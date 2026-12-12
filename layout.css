@@ -1,0 +1,44 @@
+/* div{
+    background-color: aqua;
+    display:  inline-block;
+    border:1px solid black;
+    width:100px;
+    height:100px;
+}
+
+a{
+    background-color: azure;
+    display:block;
+    border: 1px solid black;
+    width:100px;
+    height:100px;
+    
+} */
+
+
+div{
+    display:inline-block;
+    border:1px solid black;
+    height:100px;
+}
+
+header{
+    text-align:center;
+    height:50px;
+    border:1px solid black;
+    width:400px;
+    
+}
+
+Footer{
+    text-align:center;
+    height:50px;
+    border:1px solid black;
+    width:400px;
+}
+
+div{
+    position:static;
+    top:80px;
+    left:40px;
+}

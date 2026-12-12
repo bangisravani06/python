@@ -1,0 +1,21 @@
+/* Stylling all<h1>element*/
+        h1{
+            color:blue;
+            text-align:center;
+            font-size: 40px;
+        }
+
+        p {
+        color: rgb(5, 24, 5);
+        font-size:20px;
+        line-height: 1.5;
+    }
+
+    button {
+        background-color: black;
+        color:white;
+        padding:12px 20px;
+        border:none;
+        border-radius: 5px;
+        font-size: 16px;
+    }

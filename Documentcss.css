@@ -1,0 +1,69 @@
+*{
+    border:1px dotted black;
+}
+div{
+    background-color: rgb(139, 182, 197);
+}
+#add,p{
+    background-color: rgb(174, 242, 64);
+}
+.kids{
+    color:blue;
+}
+.list{
+    border:1 px solid red;
+}
+[href]{
+    text-decoration: none;
+}
+[href="https://home.com"]{
+    color:green;
+}
+[ href^="https://a"]{
+    color:orange;
+}
+[ href$=".in"]{
+    color:purple;
+}
+[ href*="home"]{
+    color:yellowgreen;
+}
+
+
+[ href*="h"]{
+        color: blueviolet;
+    }
+
+    [href*="w.g"]{
+        color:mediumspringgreen
+    }
+
+    [href$="t"]{
+        color:mediumvioletred
+    }
+
+    [href^="h"]{
+        color:midnightblue
+    }
+ 
+    div{
+        padding: 30px;
+    }
+    div div:first-child{
+        background-color:lightpink ;
+    }
+
+    div div:first-child::first-letter{
+        background-color:rgb(232, 7, 41) ;
+    }
+
+    p::before{
+        content: "thank you for visiting"
+    }
+    div div{
+        background-color:hsla(120,100%,50%);
+        width:400px;
+        border:2px solid rgb(39, 34, 39);
+        padding:10px,20px;
+        text-align:center;
+    }

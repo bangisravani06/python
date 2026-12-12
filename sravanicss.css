@@ -1,0 +1,25 @@
+body{
+        background-color:rgba(158, 107, 155, 0.927);
+        font-family: Arial,sanns-seirf;
+        margin:30px;
+    }
+
+    /* Stylling all<h1>element*/
+        h1{
+            color:blue;
+            text-align:center;
+            font-size: 40px;
+        }
+
+        p {
+        color: rgb(131, 22, 82);
+        font-size:20px;
+        line-height: 1.5;
+    }
+
+    
+    img{
+        width:200px;
+        border:5px solid black;
+        border-radius: 10px;
+    }
